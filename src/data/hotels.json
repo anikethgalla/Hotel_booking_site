@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "The Grand Budapest",
+    "city": "Budapest",
+    "price": 250,
+    "rating": 4.8,
+    "reviews": 120,
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80",
+    "amenities": ["WiFi", "Pool", "Spa"],
+    "description": "A historic hotel with luxury amenities and breathtaking views."
+  },
+  {
+    "id": 2,
+    "name": "Seaside Paradise",
+    "city": "Malibu",
+    "price": 450,
+    "rating": 4.9,
+    "reviews": 85,
+    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+    "amenities": ["WiFi", "Beach Access", "Bar"],
+    "description": "Relax by the ocean in this exclusive resort."
+  },
+  {
+    "id": 3,
+    "name": "Urban Loft Stay",
+    "city": "New York",
+    "price": 180,
+    "rating": 4.2,
+    "reviews": 200,
+    "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80",
+    "amenities": ["WiFi", "Gym", "Workspace"],
+    "description": "Modern loft in the heart of the city, perfect for business travelers."
+  },
+  {
+    "id": 4,
+    "name": "Mountain Retreat",
+    "city": "Aspen",
+    "price": 300,
+    "rating": 4.7,
+    "reviews": 95,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPst2jMB820smCmcydl3RJbKCDN3Q1IukwdQ&s",
+    "amenities": ["Fireplace", "Hiking", "Parking"],
+    "description": "Cozy cabin vibes with luxury service in the mountains."
+  },
+  {
+    "id": 5,
+    "name": "Budget City Inn",
+    "city": "London",
+    "price": 90,
+    "rating": 3.5,
+    "reviews": 40,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJspqGHL9Ffa9N_LQ4crDazEjcvY4mnHTQOQ&s",
+    "amenities": ["WiFi", "Breakfast"],
+    "description": "Affordable comfort in central London."
+  }
+]
